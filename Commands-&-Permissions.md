@@ -1,6 +1,6 @@
 
-> /deposit <Amount> - moneydeposit.deposit
-> /deposit <Amount> <Target> - moneydeposit.target
+> /deposit (Amount) - moneydeposit.deposit
+> /deposit (Amount) (Target) - moneydeposit.target
 
 > /deposit reload (Admin stuffs) - moneydeposit.admin
 
